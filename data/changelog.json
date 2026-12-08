@@ -2966,5 +2966,28 @@
     "old": 1.5069,
     "new": 1.564,
     "kind": "promo_price"
+  },
+  {
+    "date": "2026-12-08",
+    "source": "openrouter-api",
+    "model": "gpt56sol",
+    "dimension": "inP",
+    "old": 5,
+    "new": 5.5,
+    "kind": "hike"
+  },
+  {
+    "date": "2026-12-08",
+    "source": "openrouter-api",
+    "model": "qwen/qwen4-35b-a3b:tee",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-08",
+    "source": "openrouter-api",
+    "model": "thinkingmachines/inkling-2-mini:tee",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
   }
 ]

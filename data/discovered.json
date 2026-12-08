@@ -8,7 +8,19 @@
     "context_length": 1048576,
     "released": "2026-12-04",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "status": "pending"
+  },
+  {
+    "slug": "qwen/qwen4-35b-a3b:tee",
+    "vendor": "qwen",
+    "name": "Qwen: Qwen4 35B A3B (TEE)",
+    "inP": 0.039,
+    "outP": 0.29,
+    "context_length": 1048576,
+    "released": "2026-12-04",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -20,7 +32,7 @@
     "context_length": 1000000,
     "released": "2026-12-03",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -32,19 +44,31 @@
     "context_length": 1048576,
     "released": "2026-12-02",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
     "slug": "thinkingmachines/inkling-2-mini",
     "vendor": "thinkingmachines",
     "name": "Thinking Machines: Inkling 2 Mini",
-    "inP": 0.06,
-    "outP": 0.24,
+    "inP": 0.0248,
+    "outP": 0.099,
     "context_length": 1048576,
     "released": "2026-11-21",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
+    "status": "pending"
+  },
+  {
+    "slug": "thinkingmachines/inkling-2-mini:tee",
+    "vendor": "thinkingmachines",
+    "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+    "inP": 0.025,
+    "outP": 0.1,
+    "context_length": 262144,
+    "released": "2026-11-21",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -56,7 +80,7 @@
     "context_length": 128000,
     "released": "2026-11-20",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -68,7 +92,7 @@
     "context_length": 1048576,
     "released": "2026-11-18",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -80,7 +104,7 @@
     "context_length": 1048576,
     "released": "2026-11-18",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -92,7 +116,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -104,7 +128,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -116,7 +140,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -128,7 +152,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -140,7 +164,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -152,7 +176,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -164,7 +188,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -176,7 +200,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -188,7 +212,7 @@
     "context_length": 1000000,
     "released": "2026-11-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -200,7 +224,7 @@
     "context_length": 1048576,
     "released": "2026-11-12",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -212,7 +236,7 @@
     "context_length": 1048576,
     "released": "2026-11-12",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -224,7 +248,7 @@
     "context_length": 1048576,
     "released": "2026-11-10",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -236,7 +260,7 @@
     "context_length": 1048576,
     "released": "2026-11-10",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -260,7 +284,7 @@
     "context_length": 1000000,
     "released": "2026-11-09",
     "first_seen": "2026-11-10",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -272,7 +296,7 @@
     "context_length": 1000000,
     "released": "2026-11-09",
     "first_seen": "2026-11-10",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -284,7 +308,7 @@
     "context_length": 1048576,
     "released": "2026-11-09",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -296,7 +320,7 @@
     "context_length": 1000000,
     "released": "2026-11-09",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -308,7 +332,7 @@
     "context_length": 131072,
     "released": "2026-11-05",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -320,7 +344,7 @@
     "context_length": 131072,
     "released": "2026-11-04",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -332,7 +356,7 @@
     "context_length": 1048576,
     "released": "2026-11-02",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -344,7 +368,7 @@
     "context_length": 400000,
     "released": "2026-10-29",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -356,7 +380,7 @@
     "context_length": 1000000,
     "released": "2026-10-29",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -368,7 +392,7 @@
     "context_length": 1000000,
     "released": "2026-10-29",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -380,7 +404,7 @@
     "context_length": 1050000,
     "released": "2026-10-26",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -392,7 +416,7 @@
     "context_length": 1050000,
     "released": "2026-10-26",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -404,7 +428,7 @@
     "context_length": 1050000,
     "released": "2026-10-26",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -416,7 +440,7 @@
     "context_length": 1050000,
     "released": "2026-10-26",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "status": "pending"
   },
   {
@@ -453,30 +477,6 @@
     "released": "2026-10-19",
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-22",
-    "status": "pending"
-  },
-  {
-    "slug": "minimax/minimax-m3.1-flash",
-    "vendor": "minimax",
-    "name": "MiniMax: MiniMax M3.1 Flash",
-    "inP": 0.15,
-    "outP": 0.6,
-    "context_length": 1048576,
-    "released": "2026-10-19",
-    "first_seen": "2026-10-23",
-    "last_seen": "2026-12-03",
-    "status": "pending"
-  },
-  {
-    "slug": "deepseek/deepseek-v4.1-flash-1017",
-    "vendor": "deepseek",
-    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-    "inP": 0.02,
-    "outP": 0.2,
-    "context_length": 1048576,
-    "released": "2026-10-17",
-    "first_seen": "2026-10-17",
-    "last_seen": "2026-12-01",
     "status": "pending"
   }
 ]
