@@ -3014,5 +3014,23 @@
     "model": "google/gemini-nano-banana-3",
     "kind": "discovered",
     "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-10",
+    "source": "openrouter-api",
+    "model": "dsv4pro",
+    "dimension": "inP",
+    "old": 0.737,
+    "new": 0.6643,
+    "kind": "promo_price"
+  },
+  {
+    "date": "2026-12-10",
+    "source": "openrouter-api",
+    "model": "dsv4pro",
+    "dimension": "outP",
+    "old": 1.5075,
+    "new": 1.5581,
+    "kind": "promo_price"
   }
 ]
