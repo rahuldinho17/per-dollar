@@ -1,5 +1,29 @@
 [
   {
+    "slug": "openai/gpt-6.3-astra",
+    "vendor": "openai",
+    "name": "OpenAI: GPT-6.3 Astra",
+    "inP": 8,
+    "outP": 40,
+    "context_length": 1050000,
+    "released": "2026-12-11",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "status": "pending"
+  },
+  {
+    "slug": "openai/gpt-6.3-astra:batch",
+    "vendor": "openai",
+    "name": "OpenAI: GPT-6.3 Astra (batch)",
+    "inP": 4,
+    "outP": 20,
+    "context_length": 1050000,
+    "released": "2026-12-11",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "status": "pending"
+  },
+  {
     "slug": "google/gemini-nano-banana-3",
     "vendor": "google",
     "name": "Google: Nano Banana 3",
@@ -8,7 +32,7 @@
     "context_length": 131072,
     "released": "2026-12-08",
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -20,7 +44,7 @@
     "context_length": 1048576,
     "released": "2026-12-04",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -32,7 +56,7 @@
     "context_length": 1048576,
     "released": "2026-12-04",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -44,7 +68,7 @@
     "context_length": 1000000,
     "released": "2026-12-03",
     "first_seen": "2026-12-04",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -56,7 +80,7 @@
     "context_length": 1048576,
     "released": "2026-12-02",
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -68,7 +92,7 @@
     "context_length": 1048576,
     "released": "2026-11-21",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -80,7 +104,7 @@
     "context_length": 262144,
     "released": "2026-11-21",
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -92,7 +116,7 @@
     "context_length": 128000,
     "released": "2026-11-20",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -104,7 +128,7 @@
     "context_length": 1048576,
     "released": "2026-11-18",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -116,7 +140,7 @@
     "context_length": 1048576,
     "released": "2026-11-18",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -128,7 +152,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -140,7 +164,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -152,7 +176,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -164,7 +188,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -176,7 +200,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -188,7 +212,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -200,7 +224,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -212,7 +236,7 @@
     "context_length": 1050000,
     "released": "2026-11-17",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -224,7 +248,7 @@
     "context_length": 1000000,
     "released": "2026-11-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -236,7 +260,7 @@
     "context_length": 1048576,
     "released": "2026-11-12",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -248,7 +272,7 @@
     "context_length": 1048576,
     "released": "2026-11-12",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -260,7 +284,7 @@
     "context_length": 1048576,
     "released": "2026-11-10",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -272,7 +296,7 @@
     "context_length": 1048576,
     "released": "2026-11-10",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -296,7 +320,7 @@
     "context_length": 1000000,
     "released": "2026-11-09",
     "first_seen": "2026-11-10",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -308,7 +332,7 @@
     "context_length": 1000000,
     "released": "2026-11-09",
     "first_seen": "2026-11-10",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -320,7 +344,7 @@
     "context_length": 1048576,
     "released": "2026-11-09",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -332,7 +356,7 @@
     "context_length": 1000000,
     "released": "2026-11-09",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -344,7 +368,7 @@
     "context_length": 131072,
     "released": "2026-11-05",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -356,7 +380,7 @@
     "context_length": 131072,
     "released": "2026-11-04",
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -368,7 +392,7 @@
     "context_length": 1048576,
     "released": "2026-11-02",
     "first_seen": "2026-11-03",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -380,7 +404,7 @@
     "context_length": 400000,
     "released": "2026-10-29",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -392,7 +416,7 @@
     "context_length": 1000000,
     "released": "2026-10-29",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -404,7 +428,7 @@
     "context_length": 1000000,
     "released": "2026-10-29",
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-11",
     "status": "pending"
   },
   {
@@ -453,30 +477,6 @@
     "released": "2026-10-26",
     "first_seen": "2026-10-27",
     "last_seen": "2026-12-10",
-    "status": "pending"
-  },
-  {
-    "slug": "moonshotai/kimi-k3.1-pro",
-    "vendor": "moonshotai",
-    "name": "MoonshotAI: Kimi K3.1 Pro",
-    "inP": 0.253,
-    "outP": 8.1,
-    "context_length": 1048576,
-    "released": "2026-10-23",
-    "first_seen": "2026-10-24",
-    "last_seen": "2026-12-07",
-    "status": "pending"
-  },
-  {
-    "slug": "moonshotai/kimi-k3.1-pro:batch",
-    "vendor": "moonshotai",
-    "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
-    "inP": 0.372,
-    "outP": 5.583,
-    "context_length": 1048576,
-    "released": "2026-10-23",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-12-07",
     "status": "pending"
   }
 ]
