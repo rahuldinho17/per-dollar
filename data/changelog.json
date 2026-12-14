@@ -3118,5 +3118,57 @@
     "old": 5,
     "new": 5.5,
     "kind": "promo_end"
+  },
+  {
+    "date": "2026-12-14",
+    "source": "openrouter-api",
+    "model": "gpt56sol",
+    "dimension": "inP",
+    "old": 5.5,
+    "new": 5,
+    "kind": "promo_price"
+  },
+  {
+    "date": "2026-12-14",
+    "source": "openrouter-api",
+    "model": "kimik3",
+    "dimension": "inP",
+    "old": 1.5,
+    "new": 0.192,
+    "kind": "promo_price"
+  },
+  {
+    "date": "2026-12-14",
+    "source": "openrouter-api",
+    "model": "kimik3",
+    "dimension": "outP",
+    "old": 7.5,
+    "new": 15.9,
+    "kind": "promo_end"
+  },
+  {
+    "date": "2026-12-14",
+    "source": "openrouter-api",
+    "model": "dsv4pro",
+    "dimension": "inP",
+    "old": 0.89,
+    "new": 0.7504,
+    "kind": "promo_price"
+  },
+  {
+    "date": "2026-12-14",
+    "source": "openrouter-api",
+    "model": "dsv4pro",
+    "dimension": "outP",
+    "old": 1.5069,
+    "new": 1.5625,
+    "kind": "promo_price"
+  },
+  {
+    "date": "2026-12-14",
+    "source": "openrouter-api",
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
   }
 ]
