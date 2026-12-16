@@ -377,8 +377,8 @@
       "confirmed_at": "2026-12-16",
       "check_note": "not confirmed on the provider page (page shows $0.003, $0.006, $0.022, $0.044, $0.15, $0.3, $0.6, $0.66 near the model name; we publish $1.6/$3.96 (output matched, input did not)); price matches OpenRouter's listing",
       "promo": {
-        "input_per_mtok": 0.5916,
-        "output_per_mtok": 1.5239,
+        "input_per_mtok": 0.8468,
+        "output_per_mtok": 1.5228,
         "ends": null
       }
     }

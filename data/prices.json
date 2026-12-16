@@ -442,12 +442,12 @@
       "or_check": {
         "date": "2026-12-16",
         "listed": true,
-        "inP": 0.5916,
-        "outP": 1.5239
+        "inP": 0.8468,
+        "outP": 1.5228
       },
-      "promoIn": 0.5916,
+      "promoIn": 0.8468,
       "promo_tracked_at": "2026-12-16",
-      "promoOut": 1.5239,
+      "promoOut": 1.5228,
       "price_changed_at": "2026-10-31"
     }
   ],
