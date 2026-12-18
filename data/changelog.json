@@ -3245,5 +3245,26 @@
     "old": 1.5228,
     "new": 1.5082,
     "kind": "promo_price"
+  },
+  {
+    "date": "2026-12-18",
+    "source": "openrouter-api",
+    "model": "mistralai/mistral-5-flash",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-18",
+    "source": "openrouter-api",
+    "model": "mistralai/mistral-5-nano",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-18",
+    "source": "openrouter-api",
+    "model": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
   }
 ]
