@@ -3266,5 +3266,35 @@
     "model": "deepseek/deepseek-v4.1-flash-1214:tee",
     "kind": "discovered",
     "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-19",
+    "source": "openrouter-api",
+    "model": "dsv4pro",
+    "dimension": "inP",
+    "old": 0.8882,
+    "new": 0.8812,
+    "kind": "promo_price"
+  },
+  {
+    "date": "2026-12-19",
+    "source": "openrouter-api",
+    "model": "google/gemini-helium",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-19",
+    "source": "openrouter-api",
+    "model": "google/gemini-helium:batch",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-19",
+    "source": "openrouter-api",
+    "model": "qwen/qwen4-35b-a3b:batch",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
   }
 ]
