@@ -3296,5 +3296,12 @@
     "model": "qwen/qwen4-35b-a3b:batch",
     "kind": "discovered",
     "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-20",
+    "source": "openrouter-api",
+    "model": "google/gemini-omni-1.2-flash",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
   }
 ]
