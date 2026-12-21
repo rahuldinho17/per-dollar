@@ -3303,5 +3303,21 @@
     "model": "google/gemini-omni-1.2-flash",
     "kind": "discovered",
     "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-21",
+    "source": "openrouter-api",
+    "model": "dsv4pro",
+    "dimension": "inP",
+    "old": 0.8812,
+    "new": 0.8882,
+    "kind": "promo_price"
+  },
+  {
+    "date": "2026-12-21",
+    "source": "openrouter-api",
+    "model": "thinkingmachines/inkling-2-small:tee",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
   }
 ]
