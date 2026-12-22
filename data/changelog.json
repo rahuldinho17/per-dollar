@@ -3319,5 +3319,33 @@
     "model": "thinkingmachines/inkling-2-small:tee",
     "kind": "discovered",
     "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-22",
+    "source": "openrouter-api",
+    "model": "openai/gpt-6.2-cyber",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-22",
+    "source": "openrouter-api",
+    "model": "anthropic/claude-opus-5.6",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-22",
+    "source": "openrouter-api",
+    "model": "anthropic/claude-sonnet-5.6",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
+  },
+  {
+    "date": "2026-12-22",
+    "source": "openrouter-api",
+    "model": "thinkingmachines/inkling-2-small:tee",
+    "kind": "discovered",
+    "note": "new listing from a tracked vendor, not yet in the price sheet"
   }
 ]
